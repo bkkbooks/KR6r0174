@@ -1,0 +1,196 @@
+canonical_identifier: bkk:krp/KR6r0174/v1
+canonical_location: https://kanripo.org/bkk/KR6r0174/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛般若經集驗記
+  identifiers:
+    alt_id:
+    - X87n1629
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1629.xml
+    old_id: X87n1629
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0174_000.yaml, hash: 'sha256:b303381abf5b4b5f3e7be9b742ae8cb7ba63e655837726f7a607ef17eb77f779'}
+  - {seq: 1, filename: KR6r0174_001.yaml, hash: 'sha256:f63bb1cd40d5424026df69b17327c7b8d27086d89c8ad96d03420ebb427bf6b5'}
+  - {seq: 2, filename: KR6r0174_002.yaml, hash: 'sha256:0ccebca18ddd6f7d0f6b85db6fc716777cb7e93bda20b91bec577c6bfacee368'}
+  - {seq: 3, filename: KR6r0174_003.yaml, hash: 'sha256:5097deabad070f7cb8846bad4bfab6ce6fe3de4f35035441ce32ff8b8720b5c3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0174_001.markers.yaml, hash: 'sha256:5415b160e583fb706b812c1ad63ed37713b47b2ff15e9860e5206995a0ca295e'}
+  - {seq: 2, role: markers, filename: assets/KR6r0174_002.markers.yaml, hash: 'sha256:2f5b655d8faf70dd9709d33187bd21739d6340cf572d8991b2e8a3049427c849'}
+  - {seq: 3, role: markers, filename: assets/KR6r0174_003.markers.yaml, hash: 'sha256:b8a3fda5bdfe5aa54d85451fdab8a048466901906e334680e05529149607396d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 9982
+  label: 金剛般若經集驗記卷上并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-2
+    span:
+    - body
+    - 426
+    - 426
+  label: 救護篇第一(并序十九章)　延壽篇第二(并序十二章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-3
+    span:
+    - body
+    - 446
+    - 446
+  label: 救護篇第一(并序十九章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-4
+    span:
+    - body
+    - 5124
+    - 5124
+  label: 延壽篇第二(并序十二章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 6244
+  label: 金剛般若經集驗記卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 滅罪篇第三(并序三章)　神力篇第四(并序十六章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-mulu-2
+    span:
+    - body
+    - 27
+    - 27
+  label: 滅罪篇第三(并序三章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-mulu-3
+    span:
+    - body
+    - 1693
+    - 1693
+  label: 神力篇第四(并序十六章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 7759
+  label: 金剛般若經集驗記卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 功德篇第五(并序十章)　誠應篇第六(并序十章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-2
+    span:
+    - body
+    - 26
+    - 26
+  label: 功德篇第五(并序十章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-3
+    span:
+    - body
+    - 4940
+    - 4940
+  label: 誠應篇第六(并序十章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-4
+    span:
+    - body
+    - 6847
+    - 6847
+  label: No. 1629-A
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-5
+    span:
+    - body
+    - 7260
+    - 7260
+  label: No. 1629-B 金剛般若經集驗拾遺
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-6
+    span:
+    - body
+    - 7495
+    - 7495
+  label: No. 1629-C 刻金剛般若經集驗記後序
+  type: mulu
+  level: 1
+hash: sha256:97ddf246a9e32f559c1eae1258e33642e5641d013cbb3c89d708adda7d62e5c6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

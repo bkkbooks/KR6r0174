@@ -1,0 +1,192 @@
+canonical_identifier: bkk:krp/KR6r0174/X/v1
+canonical_location: https://kanripo.org/bkk/KR6r0174/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛般若經集驗記
+  identifiers:
+    krp: KR6r0174
+    cbeta: X87n1629
+    cbeta_old_id: X87n1629
+    authorityid: CA0001607
+    json_key: X1629
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1629.xml
+    old_id: X87n1629
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0174_000-X.yaml, hash: 'sha256:b303381abf5b4b5f3e7be9b742ae8cb7ba63e655837726f7a607ef17eb77f779'}
+  - {seq: 1, filename: KR6r0174_001-X.yaml, hash: 'sha256:d14d5aa831e1edfa8f94f3db0d3256d30874d823fabf73d08a1df2de08843ceb'}
+  - {seq: 2, filename: KR6r0174_002-X.yaml, hash: 'sha256:f9c054b8a46d06877aed62f4f2ae47e8fa64e0b2c92c897fa9ed2aac9007c973'}
+  - {seq: 3, filename: KR6r0174_003-X.yaml, hash: 'sha256:a6377f8de1db9f7b7b9ff64bf4ea6e1437d601efa041b4f35b60b8f504fc1170'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0174_000-X.markers.yaml, hash: 'sha256:130688609c178e15ed3098ae0568a8403d250e643da38044d8b1f4710880492b'}
+  - {seq: 1, role: markers, filename: assets/KR6r0174_001-X.markers.yaml, hash: 'sha256:f796b352719e8229aeda70572d0ed11d74a8a723346fcb191f20d4c404e48e58'}
+  - {seq: 2, role: markers, filename: assets/KR6r0174_002-X.markers.yaml, hash: 'sha256:9e8e35b262cb0bc25fc8151182e10579b738842eb76b13afe970333231726b2b'}
+  - {seq: 3, role: markers, filename: assets/KR6r0174_003-X.markers.yaml, hash: 'sha256:d710002005a613ef5e0e87ad400bc56f3c0c7cb4132fc1d29ee9e0ff3d274f2a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 9982
+  label: 金剛般若經集驗記卷上并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-2
+    span:
+    - body
+    - 426
+    - 426
+  label: 救護篇第一(并序十九章)　延壽篇第二(并序十二章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-3
+    span:
+    - body
+    - 446
+    - 446
+  label: 救護篇第一(并序十九章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0174_X_001-mulu-4
+    span:
+    - body
+    - 5124
+    - 5124
+  label: 延壽篇第二(并序十二章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 6244
+  label: 金剛般若經集驗記卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 滅罪篇第三(并序三章)　神力篇第四(并序十六章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-mulu-2
+    span:
+    - body
+    - 27
+    - 27
+  label: 滅罪篇第三(并序三章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0174_X_002-mulu-3
+    span:
+    - body
+    - 1693
+    - 1693
+  label: 神力篇第四(并序十六章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 7759
+  label: 金剛般若經集驗記卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 功德篇第五(并序十章)　誠應篇第六(并序十章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-2
+    span:
+    - body
+    - 26
+    - 26
+  label: 功德篇第五(并序十章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-3
+    span:
+    - body
+    - 4940
+    - 4940
+  label: 誠應篇第六(并序十章)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-4
+    span:
+    - body
+    - 6847
+    - 6847
+  label: No. 1629-A
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-5
+    span:
+    - body
+    - 7260
+    - 7260
+  label: No. 1629-B 金剛般若經集驗拾遺
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0174_X_003-mulu-6
+    span:
+    - body
+    - 7495
+    - 7495
+  label: No. 1629-C 刻金剛般若經集驗記後序
+  type: mulu
+  level: 1
+hash: sha256:140bf73fe85309f98e09185b5e96fd3a46136340fe9aefb1879de499eafe6945

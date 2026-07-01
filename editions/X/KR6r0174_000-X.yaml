@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0174/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛般若經集驗記
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1629.xml
+    old_id: X87n1629
+hash: sha256:b303381abf5b4b5f3e7be9b742ae8cb7ba63e655837726f7a607ef17eb77f779
