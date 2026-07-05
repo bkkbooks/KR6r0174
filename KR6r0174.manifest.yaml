@@ -22,13 +22,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0174_000.yaml, hash: 'sha256:b303381abf5b4b5f3e7be9b742ae8cb7ba63e655837726f7a607ef17eb77f779'}
-  - {seq: 1, filename: KR6r0174_001.yaml, hash: 'sha256:f63bb1cd40d5424026df69b17327c7b8d27086d89c8ad96d03420ebb427bf6b5'}
-  - {seq: 2, filename: KR6r0174_002.yaml, hash: 'sha256:0ccebca18ddd6f7d0f6b85db6fc716777cb7e93bda20b91bec577c6bfacee368'}
-  - {seq: 3, filename: KR6r0174_003.yaml, hash: 'sha256:5097deabad070f7cb8846bad4bfab6ce6fe3de4f35035441ce32ff8b8720b5c3'}
+  - {seq: 1, filename: KR6r0174_001.yaml, hash: 'sha256:d14d5aa831e1edfa8f94f3db0d3256d30874d823fabf73d08a1df2de08843ceb'}
+  - {seq: 2, filename: KR6r0174_002.yaml, hash: 'sha256:f9c054b8a46d06877aed62f4f2ae47e8fa64e0b2c92c897fa9ed2aac9007c973'}
+  - {seq: 3, filename: KR6r0174_003.yaml, hash: 'sha256:a6377f8de1db9f7b7b9ff64bf4ea6e1437d601efa041b4f35b60b8f504fc1170'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0174_001.markers.yaml, hash: 'sha256:5415b160e583fb706b812c1ad63ed37713b47b2ff15e9860e5206995a0ca295e'}
-  - {seq: 2, role: markers, filename: assets/KR6r0174_002.markers.yaml, hash: 'sha256:2f5b655d8faf70dd9709d33187bd21739d6340cf572d8991b2e8a3049427c849'}
-  - {seq: 3, role: markers, filename: assets/KR6r0174_003.markers.yaml, hash: 'sha256:b8a3fda5bdfe5aa54d85451fdab8a048466901906e334680e05529149607396d'}
+  - {seq: 0, role: markers, filename: assets/KR6r0174_000.markers.yaml, hash: 'sha256:f3458a79629ead72fa08e56e408cb5fb5b98ca677b35f7832a82f9cb1cee03b6'}
+  - {seq: 1, role: markers, filename: assets/KR6r0174_001.markers.yaml, hash: 'sha256:3f918a6970fde54aafba66059eafa313bf6c7b362776a052c9f5a1e9567ebd1c'}
+  - {seq: 2, role: markers, filename: assets/KR6r0174_002.markers.yaml, hash: 'sha256:5cc4110053a395e9dd733f4be484849afd68b867b03480d0ea48550484b05c65'}
+  - {seq: 3, role: markers, filename: assets/KR6r0174_003.markers.yaml, hash: 'sha256:a39d9890ebc825ef1803bc293a0b84e1e23210720acc1ce71ee96d5296dd6654'}
 table_of_contents:
 - ref:
     seq: 1
@@ -190,7 +191,4 @@ table_of_contents:
   label: No. 1629-C 刻金剛般若經集驗記後序
   type: mulu
   level: 1
-hash: sha256:97ddf246a9e32f559c1eae1258e33642e5641d013cbb3c89d708adda7d62e5c6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:062a0d0c9a7273f94c837f6a3995fb0731471ec6a972cd7a9370ae1271aafcf8
