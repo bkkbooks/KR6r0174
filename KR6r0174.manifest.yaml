@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0174/v1
 canonical_location: https://kanripo.org/bkk/KR6r0174/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛般若經集驗記
   identifiers:
@@ -22,14 +22,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0174_000.yaml, hash: 'sha256:b303381abf5b4b5f3e7be9b742ae8cb7ba63e655837726f7a607ef17eb77f779'}
-  - {seq: 1, filename: KR6r0174_001.yaml, hash: 'sha256:d14d5aa831e1edfa8f94f3db0d3256d30874d823fabf73d08a1df2de08843ceb'}
-  - {seq: 2, filename: KR6r0174_002.yaml, hash: 'sha256:f9c054b8a46d06877aed62f4f2ae47e8fa64e0b2c92c897fa9ed2aac9007c973'}
-  - {seq: 3, filename: KR6r0174_003.yaml, hash: 'sha256:a6377f8de1db9f7b7b9ff64bf4ea6e1437d601efa041b4f35b60b8f504fc1170'}
+  - {seq: 1, filename: KR6r0174_001.yaml, hash: 'sha256:4d47acb782165c66fbfe000f9eb9dd8624cf1f843e8f4c594be08b84dbcc927f'}
+  - {seq: 2, filename: KR6r0174_002.yaml, hash: 'sha256:78a023694525045c4b97aeb2d9199a1e62d98bb5c857a703f519229be0e1614c'}
+  - {seq: 3, filename: KR6r0174_003.yaml, hash: 'sha256:dbba1ca93c0266b933baa0ef884a32348955346bec654606904487e29643e8c4'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6r0174_000.markers.yaml, hash: 'sha256:f3458a79629ead72fa08e56e408cb5fb5b98ca677b35f7832a82f9cb1cee03b6'}
-  - {seq: 1, role: markers, filename: assets/KR6r0174_001.markers.yaml, hash: 'sha256:3f918a6970fde54aafba66059eafa313bf6c7b362776a052c9f5a1e9567ebd1c'}
-  - {seq: 2, role: markers, filename: assets/KR6r0174_002.markers.yaml, hash: 'sha256:5cc4110053a395e9dd733f4be484849afd68b867b03480d0ea48550484b05c65'}
-  - {seq: 3, role: markers, filename: assets/KR6r0174_003.markers.yaml, hash: 'sha256:a39d9890ebc825ef1803bc293a0b84e1e23210720acc1ce71ee96d5296dd6654'}
+  - {seq: 1, role: markers, filename: assets/KR6r0174_001.markers.yaml, hash: 'sha256:ce163cf13165d02d646c20884c8bcc655843212f94f8a9f2dab5a68a54744cc0'}
+  - {seq: 2, role: markers, filename: assets/KR6r0174_002.markers.yaml, hash: 'sha256:e75000d4bedfb803c7cb45aa64a26f4ab3fff15c86b543598b9f450a1a723798'}
+  - {seq: 3, role: markers, filename: assets/KR6r0174_003.markers.yaml, hash: 'sha256:72700b8967a1b283ee6f2410419a1421ea1455a875ab615aecd15f24a042780e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -191,4 +191,7 @@ table_of_contents:
   label: No. 1629-C 刻金剛般若經集驗記後序
   type: mulu
   level: 1
-hash: sha256:062a0d0c9a7273f94c837f6a3995fb0731471ec6a972cd7a9370ae1271aafcf8
+hash: sha256:f73a54ca9bca07d2e86c55c759cb379382349c5dd91ec6bb4af228241a260bb5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
